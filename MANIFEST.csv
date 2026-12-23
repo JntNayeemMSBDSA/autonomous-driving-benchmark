@@ -1,7 +1,7 @@
 path,category,size_bytes,sha256,description
 MANIFEST.csv,root_documentation,,SELF_REFERENCE_NOT_APPLICABLE,Manifest of every project file. Its own hash is omitted because a manifest cannot contain a stable hash of itself.
-README.md,root_documentation,12381,1068cff5e6fa828421964c34f1b297fd553948303fe63a7bbe96debdf13b471c,"Project overview, architecture, findings, reproduction steps, ethics, and limitations."
-assumptions_and_limitations.xlsx,root_documentation,9373,2fed78442c524c638ac7a0cc1246f1642e847a7860df7988ea2a3c2db435b59a,Structured scenario assumptions and public-data limitation register.
+README.md,root_documentation,31696,459b1414d7fcef8c85905021151697f203aa9d27fdb70c4b7754cb918fb62e45,"Project overview, architecture, findings, reproduction steps, ethics, and limitations."
+assumptions_and_limitations.xlsx,root_documentation,9393,dcbb6bdd3ff34a4c4be022cda6dd704035180149cc406bf31931ef047c6e52aa,Structured scenario assumptions and public-data limitation register.
 data/cleaned/bridge_company_technology.csv,data,445,929a022afee900c3f1913aaa55b42abe5761638c9d90d5426205dfc7749eec36,"Canonical cleaned dimension, fact, bridge, or supporting analytical table."
 data/cleaned/dim_company.csv,data,1670,eb04c28d859693c3b44e4e475c06e2aca8e88ede2da41c9459649ae8e24691c7,"Canonical cleaned dimension, fact, bridge, or supporting analytical table."
 data/cleaned/dim_date.csv,data,82639,25a60e7d7af07a5403f95a43d48db5dc8df726f8d5a9d9ee57cb57bc22638ba2,"Canonical cleaned dimension, fact, bridge, or supporting analytical table."
@@ -17,7 +17,7 @@ data/cleaned/fact_gpu_pricing.csv,data,1240,630b6116f9691aedf4a1810fbc506dcfc6da
 data/cleaned/fact_partnership.csv,data,671,d07aa47f4cc39a1d2b6668d311a09156c84c7b0b194a52bbc8eebfad6034967f,"Canonical cleaned dimension, fact, bridge, or supporting analytical table."
 data/cleaned/fact_scalability_score.csv,data,9117,a5af0e2b7f82b58487aae3ea1e972c183313d1b53a2b045e394e8139c54fb6ce,"Canonical cleaned dimension, fact, bridge, or supporting analytical table."
 data/cleaned/fact_training_cost_scenario.csv,data,14551,9ac1f5f9f6ebfd2310c405fc3c6329f12e34e57e02bd13a2cc2b0174f08360e3,"Canonical cleaned dimension, fact, bridge, or supporting analytical table."
-data/data_quality/final_artifact_validation.csv,data,8705,a1324d4b30fe2965da74edb96932b0557f86f05979481a4cab8517936089b787,Final file-opening and integrity validation across project artifacts.
+data/data_quality/final_artifact_validation.csv,data,8605,6bc41340fde0bad720bed0aff8b73763e105afc6a0aa37cb4f58c3ec6bfe1e56,Final file-opening and integrity validation across project artifacts.
 data/data_quality/missing_value_profile.csv,data,7163,9fec91676896726e27fc45d212f8d5e42231d3229d2f3edb63e9512241c3ac8a,"Automated validation, reconciliation, or missing-value output."
 data/data_quality/pipeline_validation.csv,data,598,b81daccbe9419175eed63092e3adc04d14f7337a69839d1aac68980d44afc987,"Automated validation, reconciliation, or missing-value output."
 data/data_quality/pipeline_validation.json,data,1276,166c1246e0a0b80be73a8b8539786706062af7f8f524fbcd87fb6bed86607a3b,"Automated validation, reconciliation, or missing-value output."
@@ -49,8 +49,7 @@ documentation/known_limitations.md,documentation,3376,1993528c0193cc43caa3ab2aa9
 documentation/reproducibility_guide.md,documentation,1498,e1e00cf1837aef478efe63e065cd33ced39d8d4becd57c7a2b9cb12994d300da,"Supporting methodology, source, transformation, reproducibility, or limitation documentation."
 documentation/source_notes.md,documentation,1698,78d319dbe4fb782f172ee1cb693bdfc6de34dc38f259347d0624906638cfbd6f,"Supporting methodology, source, transformation, reproducibility, or limitation documentation."
 documentation/transformation_log.md,documentation,1780,535ff97e5da7fa56593f2d1e8ed7e3ec36b41b74ca59b18f66824d6e09ffcc85,"Supporting methodology, source, transformation, reproducibility, or limitation documentation."
-executive_summary.pdf,root_documentation,452992,72adc71417f191412e8e05405eef57b11af66c73daab304b1d6624ad35cc74aa,Condensed executive findings and decision implications.
-interview_guide.docx,root_documentation,45616,ee897f4858c7c439b0a363cb18c279d1518db44a2607c65ce9786c8cc41b8e28,"Interview summaries, technical explanations, challenges, and honest project framing."
+executive_summary.pdf,root_documentation,464030,e6572a7e9352a6f76503ff7db9f11e1e6954feeeb33baf5a75246c199bd8eb17,Condensed executive findings and decision implications.
 methodology.md,root_documentation,6239,5911ded7192dbe9c34c0cccbb45d74c15cd1737b68bcad7d7466217728a7bb81,"Comparability, cost-model, scalability, and evidence-strength methodology."
 notebooks/01_data_acquisition_and_audit.ipynb,notebooks,11479,b397faf98354e8412451408afbdcd399542b3f2d6351c269a565024e2e6fc869,Executed analytical notebook with stored outputs and no execution errors.
 notebooks/02_safety_and_deployment_analysis.ipynb,notebooks,48428,ce9738414bcd923df23386027e86e980feada0a635dcd60b3524b0ecdba54ee2,Executed analytical notebook with stored outputs and no execution errors.
@@ -105,8 +104,8 @@ powerbi/mockups/report_2_adas_workflow_mockup.png,powerbi,83703,b513eede4aa91df0
 powerbi/mockups/report_3_safety_deployment_mockup.png,powerbi,84305,19e8ef280f2292c2dcbb43429e17d2a559104d99408a4d844dbd5ef66746d66c,Dashboard page mockup image.
 powerbi/mockups/report_4_gpu_scalability_mockup.png,powerbi,88433,3e0fb9400251eb24c17020280f9f007b0925f6e2fc5ae49f2359b59dd12e7551,Dashboard page mockup image.
 powerbi/powerbi_ready_data.xlsx,powerbi,126766,fcd094bc5a6cd052bddd9be6ab29a298e575840d3c87129c288f42b4ef4a4c79,Power BI-ready workbook with model tables and scenario calculator.
-project_report.docx,root_documentation,781829,4f46451b16cc8b556c63fecaabecf6a4e47c26694c13037cefa36dcac3452d0a,Full analytical report in editable Word format.
-project_report.pdf,root_documentation,1238904,1d9307816ac4d43ebd48b9080e0a386dae2008f858d1c473c322225e342fad4d,Full analytical report in PDF format.
+project_report.docx,root_documentation,781818,acf1f2f4a211beaefabc4679d3deefadd20ce45ad4dcb066fb163c014f5f2c60,Full analytical report in editable Word format.
+project_report.pdf,root_documentation,1260547,3cde56108b96382bae6890688385c226ff23c03bf247738a882173775608f534,Full analytical report in PDF format.
 python/acquire_data.py,python,3112,acb90e280cbe57a66b28c14242b141540908d0917f1bf064c5b6d506feeaf088,Reproducible Python pipeline component using project-relative paths.
 python/analyze_deployment.py,python,983,e53db494e219ed5e84a8ea35577c32d50eebcd6b2f766659c25a9580ab6fb478,Reproducible Python pipeline component using project-relative paths.
 python/analyze_incidents.py,python,873,6a3c01c05749550e24f659a9295f64abfb2bd6315f4f7b4e6b348dc37d717784,Reproducible Python pipeline component using project-relative paths.
@@ -119,7 +118,6 @@ python/run_pipeline.py,python,1069,8491127a936d44350eae483500516bfb74f45ad6cd862
 python/scalability_model.py,python,1488,38e865d92bf801dfc1ca62868d7272e9db6414579f68a9787add2b18d2ec1adb,Reproducible Python pipeline component using project-relative paths.
 python/validate_data.py,python,2956,db0baf28928bdaf9ed09a438c683e5eecacfda0d0c2d8f15f9847c9d4deaff41,Reproducible Python pipeline component using project-relative paths.
 requirements.txt,root_documentation,83,2a947edd5a4927a1f973a2d8e2caf024099f350a0bbf3cf03bb08061850e762e,Project artifact: requirements.txt.
-resume_bullets.txt,root_documentation,3086,b8c925ed02261fe073e5efa9c65694807365c58b9742696345540b30137c86d3,"Role-specific resume bullets, LinkedIn copy, and portfolio description."
 source_log.xlsx,root_documentation,13432,e45934a1ec06fd7f705b9f0759ea0b78a8e7be75b9f7d464e1250dcbd1f80caf,"Traceable source register with publication dates, claims, reliability, and limitations."
 sql/01_create_schema.sql,sql,8463,8a850ee68b6ab785783c2c8d4ccd268cd6ba16fbcc56269e9bc7b42008fc0a39,"SQL schema, load, transformation, validation, analytical, reporting, or database artifact."
 sql/02_load_data.sql,sql,1337,e181ce383dc0d41f5d18d4c7e0bf29c0d9109a6c754f78da846998951604cebc,"SQL schema, load, transformation, validation, analytical, reporting, or database artifact."
