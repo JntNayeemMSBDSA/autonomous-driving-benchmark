@@ -16,8 +16,6 @@ WORKBOOK = HERE / "powerbi_ready_data.xlsx"
 PROJECT = "Autonomous_Driving_Benchmark"
 MODEL = HERE / f"{PROJECT}.SemanticModel"
 REPORT = HERE / f"{PROJECT}.Report"
-HANDOFF = ROOT / "Autonomous_Driving_PowerBI_Codex_Handoff" / "Autonomous_Driving_PowerBI_Codex_Handoff"
-THEME_SOURCE = HANDOFF / "04_PowerBI_Theme_Professional.json"
 
 
 TABLES = {
@@ -528,6 +526,11 @@ def build_pages():
 
 
 def build_report():
+    registered = REPORT / "StaticResources" / "RegisteredResources"
+    theme_name = "AutonomousDrivingProfessional"
+    theme_path = registered / f"{theme_name}.json"
+    if not theme_path.is_file():
+        raise FileNotFoundError(f"Missing report theme: {theme_path}")
     pages_root = REPORT / "definition" / "pages"
     if pages_root.exists():
         shutil.rmtree(pages_root)
@@ -551,10 +554,6 @@ def build_report():
     pages_json = {"$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json", "pageOrder": order, "activePageName": order[0]}
     (pages_root / "pages.json").write_text(json.dumps(pages_json, indent=2), encoding="utf-8")
 
-    registered = REPORT / "StaticResources" / "RegisteredResources"
-    registered.mkdir(parents=True, exist_ok=True)
-    theme_name = "AutonomousDrivingProfessional"
-    shutil.copyfile(THEME_SOURCE, registered / f"{theme_name}.json")
     report_json = {
         "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
         "themeCollection": {

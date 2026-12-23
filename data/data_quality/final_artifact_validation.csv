@@ -1,5 +1,5 @@
 path,artifact_type,status,details
-README.md,MD,PASS,characters=12381
+README.md,MD,PASS,characters=31598
 assumptions_and_limitations.xlsx,XLSX,PASS,sheets=2 names=Assumptions|Limitations
 data/cleaned/bridge_company_technology.csv,CSV,PASS,rows=30 columns=3
 data/cleaned/dim_company.csv,CSV,PASS,rows=4 columns=11
@@ -47,8 +47,7 @@ documentation/known_limitations.md,MD,PASS,characters=3376
 documentation/reproducibility_guide.md,MD,PASS,characters=1498
 documentation/source_notes.md,MD,PASS,characters=1698
 documentation/transformation_log.md,MD,PASS,characters=1780
-executive_summary.pdf,PDF,PASS,pages=7 text_chars=9681
-interview_guide.docx,DOCX,PASS,paragraphs=106 tables=10
+executive_summary.pdf,PDF,PASS,pages=7 text_chars=9660
 methodology.md,MD,PASS,characters=6231
 notebooks/01_data_acquisition_and_audit.ipynb,Notebook,PASS,cells=6 error_outputs=0
 notebooks/02_safety_and_deployment_analysis.ipynb,Notebook,PASS,cells=6 error_outputs=0
@@ -104,7 +103,7 @@ powerbi/mockups/report_3_safety_deployment_mockup.png,PNG,PASS,dimensions=1579x8
 powerbi/mockups/report_4_gpu_scalability_mockup.png,PNG,PASS,dimensions=1579x896
 powerbi/powerbi_ready_data.xlsx,XLSX,PASS,sheets=20 names=Scenario Calculator|Executive Summary|Companies|Capabilities|Deployment|Safety Indicators|GPU Pricing|Cost Scenarios|Cost Sensitivity|Scalability Scores|Weighted Scores|Score Detail|Technology|Company Technology|Partnerships|Sources|Geography|Incidents|Date|QA Results
 project_report.docx,DOCX,PASS,paragraphs=177 tables=16
-project_report.pdf,PDF,PASS,pages=20 text_chars=30244
+project_report.pdf,PDF,PASS,pages=20 text_chars=30217
 python/acquire_data.py,Python,PASS,syntax compilation succeeded
 python/analyze_deployment.py,Python,PASS,syntax compilation succeeded
 python/analyze_incidents.py,Python,PASS,syntax compilation succeeded
@@ -117,7 +116,6 @@ python/run_pipeline.py,Python,PASS,syntax compilation succeeded
 python/scalability_model.py,Python,PASS,syntax compilation succeeded
 python/validate_data.py,Python,PASS,syntax compilation succeeded
 requirements.txt,TXT,PASS,characters=83
-resume_bullets.txt,TXT,PASS,characters=3080
 source_log.xlsx,XLSX,PASS,sheets=2 names=Source Log|Reliability Guide
 sql/01_create_schema.sql,SQL,PASS,characters=8463
 sql/02_load_data.sql,SQL,PASS,characters=1337

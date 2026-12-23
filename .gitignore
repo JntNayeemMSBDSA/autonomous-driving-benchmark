@@ -22,8 +22,8 @@ powerbi/saveas_*.png
 powerbi/window_*.png
 
 # Internal build handoff package; final source artifacts are under powerbi/
-Autonomous_Driving_PowerBI_Codex_Handoff/
-Autonomous_Driving_PowerBI_Codex_Handoff.zip
+Autonomous_Driving_PowerBI_*Handoff/
+Autonomous_Driving_PowerBI_*Handoff.zip
 
 # Python and notebook caches
 __pycache__/
