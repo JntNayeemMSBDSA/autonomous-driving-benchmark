@@ -446,7 +446,6 @@ autonomous-driving-benchmark/
 |-- assumptions_and_limitations.xlsx
 |-- data_dictionary.xlsx
 |-- executive_summary.pdf
-|-- interview_guide.docx
 |-- methodology.md
 |-- project_report.docx
 |-- project_report.pdf
