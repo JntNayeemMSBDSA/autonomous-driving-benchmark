@@ -1,6 +1,5 @@
 {
   "schema_version": "1.0",
-  "knowledge_base_created": "2026-11-03",
   "project": "Autonomous Driving Technology, Cloud Computing & Scalability Benchmark",
   "repository": "https://github.com/JntNayeemMSBDSA/autonomous-driving-benchmark",
   "base_revision": "92ca645fe5741c10b3656fe52930369f264ee8f8",
@@ -83,37 +82,14 @@
     "runtime_validator_checks": 7
   },
   "files": {
-    "start": "AGENTS.md",
-    "route": "ai_knowledge/README.md",
-    "story": "ai_knowledge/01_PROJECT_STORY.md",
-    "architecture": "ai_knowledge/02_PIPELINE_AND_DATA_MODEL.md",
-    "code": "ai_knowledge/03_CODE_AND_DESIGN_DECISIONS.md",
-    "metrics": "ai_knowledge/04_METRICS_PROVENANCE.md",
-    "powerbi": "ai_knowledge/05_POWER_BI_AND_OPERATIONS.md",
-    "interviews": "ai_knowledge/06_INTERVIEW_QA.md",
     "source_register": "data/manually_compiled/source_log.csv",
     "findings": "data/reporting/findings_summary.csv",
     "sql_ddl": "sql/01_create_schema.sql",
-    "pipeline": "python/run_pipeline.py"
-  },
-  "non_claims": [
-    "actual Microsoft employment",
-    "Microsoft-internal data",
-    "9.6 TB operational ingestion",
-    "S3 Snowflake EKS deployment",
-    "2.2x measured throughput",
-    "28% measured cost-per-epoch reduction",
-    "35% measured latency reduction",
-    "enterprise RLS/scheduled refresh",
-    "actual company GPU spend",
-    "representative crash incident rates"
-  ],
-  "answer_policy": [
-    "verify against source files",
-    "include periods and units",
-    "do not infer rates without matched denominator",
-    "separate hypothetical from implemented",
-    "cite file paths and source IDs",
-    "state doc conflicts"
-  ]
+    "pipeline": "python/run_pipeline.py",
+    "scope": "documentation/benchmark/scope.md",
+    "data-model": "documentation/benchmark/data-model.md",
+    "implementation": "documentation/benchmark/implementation.md",
+    "metrics": "documentation/benchmark/metrics.md",
+    "power-bi": "documentation/benchmark/power-bi.md"
+  }
 }

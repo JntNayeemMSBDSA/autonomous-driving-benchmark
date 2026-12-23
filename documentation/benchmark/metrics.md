@@ -1,6 +1,6 @@
-# 04. Numeric facts, source provenance, formulas, and limitations
+# Metric definitions and sources
 
-## Rule: distinguish four categories
+## Evidence categories
 
 1. **Verified public-source claim:** company/regulator statement traceable to source_id, period, units and publication date. May be verified as a *statement published* by a company without independently confirming the physical fact.
 2. **Delivered dataset metric:** calculated from a file in this repository, not automatically generalizable to a population.
@@ -92,7 +92,7 @@ Tesla: supervised Level 2 automotive/consumer ADAS distribution, vision-first st
 
 The five labels used in findings: Verified, Moderately supported, Inference, Scenario, Unsupported. Match each claim to findings_summary.csv and source log rather than trusting labels alone.
 
-## Answer restrictions and common traps
+## Comparisons to avoid
 
 Do not:
 - compare raw ADS vs L2 SGO counts as risk rates.
@@ -103,7 +103,7 @@ Do not:
 - count NVIDIA/Mobileye customer fleets as provider-operated.
 - present cloud costs as measured capital or operating expenses.
 - state an independent “winner” based only on 1–5 subjective criteria.
-- merge claims about real cloud ingestion throughput and latency from another project into this public repo.
 
-## Sources and citations
-Use code/data file path plus source_id to substantiate claims. Relevant native source index: data/manually_compiled/source_log.csv. Relevant conceptual risks: documentation/known_limitations.md, data/manually_compiled/limitations.csv, methodology.md. If a value is not listed or cannot be computed from delivered records, respond "not established by this repository" and say what data would be required.
+## Source records
+
+The source register in `data/manually_compiled/source_log.csv` links each source ID to its publication date, scope and limitations. Read it alongside `documentation/known_limitations.md`, `data/manually_compiled/limitations.csv` and `methodology.md`.

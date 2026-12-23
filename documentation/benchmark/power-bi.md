@@ -1,6 +1,6 @@
-# 05. Power BI reporting, DAX, QA, reproducibility, and conflicting documentation
+# Power BI measures, validation and rebuilds
 
-## Delivered artifacts (not just mockups)
+## Report files
 
 The repository includes:
 - powerbi/Autonomous_Driving_Benchmark.pbix: refreshed saved Desktop report.
@@ -29,7 +29,7 @@ The semantic model relationships.tmdl has 20 links. They are single direction; t
 
 Unlike the database, Power BI's extra reporting tables include fact_safety_indicator, fact_cost_sensitivity, scalability_criteria and disconnected weighting_scheme. The semantic-model table count is NOT the same as SQLite physical table count.
 
-## Real DAX patterns: name the actual measure
+## DAX measures
 
 Source Count = DISTINCTCOUNT(dim_source[source_id]).
 Cutoff Violations = CALCULATE(COUNTROWS(dim_source), dim_source[cutoff_valid] = 0).
@@ -69,7 +69,7 @@ In dim_company.tmdl an import partition uses File.Contents with a local Windows 
 | sql/04_validation_checks.sql | SQL diagnostic queries for duplication, cutoff, FK, cost components |
 | powerbi/Autonomous_Driving_Benchmark_QA.md | 2026-08-10 manual Desktop, semantic model, export and visual QA report |
 
-Do not say the default Python validator dynamically runs all 20 archived checks.
+The default Python validator runs seven grouped checks. The 20 archived checks belong to a separate validation run.
 
 ## Documentation conflicts detected
 
@@ -102,8 +102,4 @@ To inspect analytical queries with local sqlite3 CLI:
   sqlite3 sql/autonomous_driving.db
   .read sql/05_analytical_queries.sql
 
-**Risk to mention in interviews:** full rebuild deletes and recreates the SQLite database; this is appropriate to a reproducible small portfolio batch, not an incremental warehouse. For a production adaptation propose staging isolation, idempotent MERGE/upserts, audit tables, partitioning, secrets/config handling, automated CI, observability and controlled release; describe these as improvements, not implemented features.
-
-## What is not documented as implemented
-
-No proven RLS policies, Power BI Service scheduled refresh, usage telemetry, gateway, data catalog service, S3/Snowflake/EKS operational deployment, 9.6 TB throughput run, model training cluster, or SLA. Use “I would extend the project by ...” for such designs, not “I implemented ...”.
+**Before rebuilding**, back up the SQLite database if it contains local changes. A full rebuild replaces the existing database. The local checks cover the model and exports. They do not test a hosted gateway, scheduled refresh or production access policies.

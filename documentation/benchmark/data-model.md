@@ -1,4 +1,4 @@
-# 02. Architecture, data contracts, ER model, grains and lineage
+# Data model and lineage
 
 ## Architecture and orchestration
 
@@ -74,7 +74,7 @@ The diagram is conceptual and omits several source-key links for readability. Us
 
 The completed Power BI model has 18 model tables and 20 declared relationships. It also contains analytical reporting tables not represented by one-to-one copies of every physical SQLite table, e.g., fact_safety_indicator, fact_cost_sensitivity, scalability_criteria and weighting_scheme. The Power BI model has one inactive date-to-incident-month relationship. All declared relationships use single-direction filtering. The GPU price -> cost scenario candidate relationship was not used in Power BI because it would give an ambiguous filter route through dim_source. Scenario rows therefore retain price-provider attributes.
 
-Do not claim that fact_disengagement is an independently populated Power BI fact. The existing README and QA explicitly say none was invented.
+The SQLite database includes `fact_disengagement`. The Power BI model does not load it as a separate fact table.
 
 ## Data cleaning lineage
 

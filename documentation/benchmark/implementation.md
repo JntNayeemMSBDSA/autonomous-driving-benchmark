@@ -1,4 +1,4 @@
-# 03. Exact functions, SQL choices, algorithms, and tradeoffs
+# Implementation decisions
 
 This walkthrough distinguishes implemented code from plausible engineering improvements. Name functions accurately, do not claim unexecuted alternatives were tested.
 
@@ -76,9 +76,6 @@ This is a full rebuild, not incremental load, CDC or SCD2. The schema includes C
 ## Where to find formulas
 For real source-of-truth implementations inspect python/gpu_cost_model.py, python/scalability_model.py, sql/05_analytical_queries.sql and TMDL measures in powerbi/Autonomous_Driving_Benchmark.SemanticModel/definition/tables/dim_company.tmdl. powerbi/dax_measures.txt is a shorter companion, not necessarily the full 53-measure deployed semantic model.
 
-## Hard interview pitfalls
-- No proof of real production GPU training, job scheduling on EKS, Snowflake ingestion, cloud storage transfer, or measured actual model latency in this repo.
-- Do not call three schema excerpt incidents a meaningful safety sample.
-- Do not infer superiority from 4.52 versus 4.21 scalability scoring; depends on subjective framework and weighting.
-- A report/export passing QA does not imply automated service refresh, enterprise RLS, or operational SLA.
-- Be clear when a feature is documented but not run on the full NHTSA archive.
+## Validation boundaries
+
+The three incident records test the ingestion logic. They cannot establish safety rates. The scalability scores depend on the chosen weights. The local report checks cover the exported report and its model. Scheduled refresh and row-level security require separate service tests.

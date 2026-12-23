@@ -1,6 +1,6 @@
-# 01. Project story: business problem to decision-ready analytics
+# Benchmark scope and comparison methods
 
-## First explain the problem in simple words
+## What can be compared?
 
 Imagine leadership wants to understand which businesses and technologies can scale autonomous driving. A conventional comparison might rank Tesla, Waymo, NVIDIA, and Mobileye on incidents, vehicles, revenue, GPU capacity or a weighted score. That would be misleading: one company sells cars and supervised driving software, another operates driverless robotaxis in defined areas, another sells compute and development platforms, and another supplies technology to automakers.
 
@@ -14,7 +14,7 @@ An earlier Microsoft client-based global internship facilitated through the Russ
 
 The reproducible public implementation has: sources and assumptions, source acquisition logic, transformation scripts, a relational analytical database, standalone notebooks, role-aware cost and scalability models, a Power BI report, QA artifacts and executive reports.
 
-## The workflow, in first-person story form
+## How the analysis works
 
 1. **Requirements and comparison contract.** I divided the leadership question into technology, safety evidence, real-world deployment, cloud development costs, partnership models and scalability. I explicitly defined what not to compare: Level 2 and Level 4 incidents without exposure alignment; vehicle deliveries with rider-only miles; customer outcomes with a chip/platform vendor's direct performance. See README.md and methodology.md.
 
@@ -36,11 +36,7 @@ The reproducible public implementation has: sources and assumptions, source acqu
 
 10. **Executive conclusions.** Waymo's published 56.7 million rider-only-mile matched analysis offers exposure-aligned safety evidence within its specific ODD; Tesla has a broad direct consumer distribution channel but not an equivalent public denominator; NVIDIA has broad train/simulate/deploy platform coverage; Mobileye provides extensive OEM system penetration. The point is different routes to scale, not a universal rank.
 
-## What a nontechnical executive should hear
-
-“We compared four companies that operate at different layers of autonomous driving. We separated verified public evidence from scenario assumptions, used a consistent historical cutoff, and tested what their technical and commercial models imply. The dashboard helps you choose the right comparison rather than combining unrelated metrics. Cloud-cost outputs estimate what a *standardized workload* would cost, not what these companies actually spend. The scalability framework exposes which conclusions change when decision priorities change.”
-
-## Three genuine analytical tensions
+## Limits on the comparison
 
 **Incompatible safety denominators.** A count of Level 2 reports versus Level 4 reports is not a safety comparison. Solution: keep reporting classes and ODD/exposure context; reference matched safety research where available; suppress invalid rankings.
 
@@ -48,14 +44,4 @@ The reproducible public implementation has: sources and assumptions, source acqu
 
 **A potentially arbitrary universal ranking.** A supplier and an operator have different scaling needs. Solution: company-role table, twelve transparent criteria, three weight sets and warnings against objective leader claims.
 
-## Concrete scope boundaries
-
-Included: public data collection and governance, reproducible local Python processing, SQLite database, SQL reporting logic, notebooks, cost scenarios, scalability model, Power BI report artifacts and QA.
-
-Not established: confidential training data, 9.6 TB real cloud ingestion, real S3-to-Snowflake transfers, running GPU training jobs on Kubernetes/EKS, 2.2x achieved measured throughput, 28% measured cost-per-epoch decrease, 35% measured latency improvement, or live production operations. Those earlier retrospective items would need their own verified implementation artifacts and should not be merged into this repository narrative.
-
-## Outcome language
-
-Safe: “Produced 54 standardized cost scenarios, 48 role-aware criterion scores, 20 PASS results in the dated QA artifact, a populated relational model, a five-page Power BI report definition with four visible pages, and 64 visuals.”
-
-Unsafe: “Improved Microsoft production throughput by 2.2x using this repository.” It is not supported by this code.
+The model estimates the cost of a standardized workload. Actual training costs, cluster throughput and production latency are outside the scope of the public data.
